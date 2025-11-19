@@ -7,7 +7,7 @@ Home
 FAQ
 
 Install & Update
-* Persiapan
+* [Persiapan](https://github.com/AbankGendutz/OpenSID/wiki/Persiapan)
 * Install di Linux
 * Install di Windows
 * Install di Cloud Hosting
