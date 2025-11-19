@@ -8,9 +8,8 @@ FAQ
 
 Install & Update
 * [Persiapan](https://github.com/AbankGendutz/OpenSID/wiki/Persiapan)
-* Install di Linux
-* Install di Windows
-* Install di Cloud Hosting
+* Instalasi
+* Update
 
 Pindah Hosting
 * Pindah Hosting
