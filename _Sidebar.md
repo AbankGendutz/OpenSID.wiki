@@ -8,7 +8,7 @@ FAQ
 
 Install & Update
 * [Persiapan](https://github.com/AbankGendutz/OpenSID/wiki/Persiapan)
-* Instalasi
+* [Instalasi](https://github.com/AbankGendutz/OpenSID/wiki/Instal-OpenSID)
 * Update
 
 Pindah Hosting
